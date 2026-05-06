@@ -1,5 +1,6 @@
 ﻿package com.sfedu.lab1_kotlin
 
+import android.annotation.SuppressLint
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -53,6 +54,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+@SuppressLint("UnusedBoxWithConstraintsScope")
 @Composable
 fun DiceLayout(modifier: Modifier = Modifier) {
     var topLeftDie by remember { mutableIntStateOf(1) }
